@@ -85,7 +85,7 @@
         // Fetch bus arrival data
         async function fetchBusData() {
             try {
-                const response = await fetch('https://bat-lta-9eb7bbf231a2.herokuapp.com/bus-arrivals?BusStopCode=43501');
+                const response = await fetch('https://bat-lta-9eb7bbf231a2.herokuapp.com/bus-arrivals?BusStopCode=43509');
                 const data = await response.json();
                 let services = [];
                 if (Array.isArray(data)) {
