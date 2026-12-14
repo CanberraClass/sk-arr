@@ -71,7 +71,7 @@
         // Fetch berth allocation map
         async function fetchBerthMap() {
             try {
-                const response = await fetch('json/berth-allocation-43509.json');
+                const response = await fetch('json/berth-allocation-bbt.json');
                 const data = await response.json();
                 berthMap = data;
                 serviceOrder = Array.isArray(data.order) ? data.order : [];
